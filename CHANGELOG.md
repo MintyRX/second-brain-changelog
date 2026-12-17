@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Feature notes: PR 45 merged
 - Feature notes: page aliases (PR 45)
 - Feature notes: PR 44 merged
 - Feature notes: links page, template share links, world map (PR 44)
