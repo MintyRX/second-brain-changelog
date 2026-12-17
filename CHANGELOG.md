@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Inbox: PR 46 merged
 - Inbox: landing page canvas section and feature suggestions
 - Inbox: record Mint's OK for the PR 37 migration
 - Feature notes: catch up with illegal.photos PRs 34 to 45
