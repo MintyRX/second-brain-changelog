@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Feature notes: guns.lol polish batch (PR 42)
 - inbox: support channel still open (help center)
 - ip-help-center: PR 41 merged
 - ip-help-center: note PR 41 audit (in review)
