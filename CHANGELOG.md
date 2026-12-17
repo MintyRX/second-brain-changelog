@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- brain-check: illegal.photos pointers match main 97bb373 (D3 badges page, metadata, D4 template library)
 - inbox: dashboard D3/D4 shipped
 - Add feature maps, the brain-check command, and file 12 inbox notes
 - Add public changelog mirror workflow (off until configured)
