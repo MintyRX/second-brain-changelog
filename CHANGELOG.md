@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- inbox: launch to-dos and premium decisions
 - Inbox: guns.lol batch 1 shipped
 - Feature notes: PR 42 merged
 - Feature notes: guns.lol polish batch (PR 42)
