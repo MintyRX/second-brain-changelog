@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Inbox: mistake note, regen modules before tests
+- Feature notes: guns.lol effects batch (PR 43)
 - inbox: launch to-dos and premium decisions
 - Inbox: guns.lol batch 1 shipped
 - Feature notes: PR 42 merged
