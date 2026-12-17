@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- inbox: dashboard D3/D4 shipped
 - Add feature maps, the brain-check command, and file 12 inbox notes
 - Add public changelog mirror workflow (off until configured)
 - inbox: dashboard D1 shipped, D2 migration live
