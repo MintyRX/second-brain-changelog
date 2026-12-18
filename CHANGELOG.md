@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos audit: pointers and map at site main 3924409, inbox notes
 - Growth: batch render pointer
 - Growth: remove duplicate week 1 note
 - Growth: log week 1 batch in the post log
