@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- personal-website: socials first + editor chevron toggle (in review)
 - illegal-photos: canvas placeholders and Advanced right-click on main (PRs 57, 58)
 - ip-bot-verify: PR 7 merged
 - ip-bot-verify: member fetch rate-limit retry (PR 7), test-account age exemption, intents note
