@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Growth: template pointer covers sound effects and hook moves
 - Growth: pointers for video templates and page recorder
 - Growth: premium-forever copy decision
 - Growth repo is MintyRX/LP-Growth
