@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos: music controls clickable on free canvas (PR 69)
 - illegal.photos: PR 68 merged, pointers on main
 - illegal.photos: particle options pointers
 - illegal.photos: reference layout features (discord server, falling particles, row style)
