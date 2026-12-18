@@ -9,6 +9,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- ip-bot-server, ip-bot-verify: #welcome; inbox note
 - Embed builder merged
 - ip-landing, ip-discord-verify: Discord invite; inbox note
 - ip-bot-server: forums; inbox note
