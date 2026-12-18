@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Home PC rule: get Mint's OK on every prompt while the PC is unreachable
 - Record the rule: working projects run on the home PC
 - inbox: clip illegal.photos site-wide images (logo, icons, 20 badges, UI icons)
 - inbox: taste skill for every new illegal.photos module
