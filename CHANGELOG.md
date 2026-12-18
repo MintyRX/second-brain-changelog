@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Brain check: Discord bot pointers on main, full file lists, Discord site pointers, decisions
 - ip-page-metadata: PR 77 merged
 - ip-spotify: PR #76 merged, on main
 - illegal-photos: metadata only on Premium page (PR 77)
