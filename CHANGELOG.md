@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- ip-bot-server pointer, Discord map row, Phase 1 inbox note
 - illegal.photos: Discord verify pointer, map section, discord_links row, inbox note
 - Canvas preview fix: feature pointer and inbox note
 - illegal.photos: home page fixes (PR 50) pointers and inbox note
