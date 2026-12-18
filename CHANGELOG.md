@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Growth: log week 1 batch in the post log
 - Growth: templates and recorder merged (PR 2)
 - Growth: template pointer covers sound effects and hook moves
 - Growth: pointers for video templates and page recorder
