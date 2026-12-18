@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- inbox: taste skill for every new illegal.photos module
 - illegal.photos: public changelog is on main
 - illegal.photos: add the public changelog feature page and note
 - Inbox: log a commit mistake
