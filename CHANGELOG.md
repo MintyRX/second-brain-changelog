@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Inbox: illegal.photos test invite code
 - ip-database: drop duplicate discord rows
 - ip-bot-presence pointer and map row; presence notes on ip-discord, ip-spotify, ip-avatar, ip-database; Phase 3 inbox note
 - ip-bot-verify on main (PR 4); restore re-post in review; ip-bot-server self-assign moved to site
