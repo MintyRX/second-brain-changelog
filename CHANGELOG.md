@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- Embed builder: pointer, map row, admin and database pages, inbox note
 - features: taste pass on dashboard shell and landing
 - ip-bot-verify pointer and map row, ip-discord-verify bot side, Phase 2 and mistake inbox notes
 - ip-bot-server pointer, Discord map row, Phase 1 inbox note
