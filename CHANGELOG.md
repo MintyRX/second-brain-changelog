@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- inbox: mistake, commit email for Vercel
 - ip-badges: Booster badge (PR 48)
 - Home PC rule: get Mint's OK on every prompt while the PC is unreachable
 - Record the rule: working projects run on the home PC
