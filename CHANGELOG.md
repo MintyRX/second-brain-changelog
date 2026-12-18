@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-spotify: PR #76 merged, on main
 - illegal-photos: metadata only on Premium page (PR 77)
 - ip-spotify: idle Not playing card, in review on claude/project-thread-zadmdo
 - ip-seo pointer: PR #75 merged, on main
