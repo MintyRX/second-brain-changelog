@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-canvas: link PR 79
+- ip-canvas: drop hggz78 duplicate note, PR 79 is the drag fix
 - ip-canvas: mark hggz78 as duplicate of pq4nzn drag fix
 - ip-canvas: smooth drag, snap on release, fit paused while held
 - personal-website: editor view count + canvas drag pointers, inbox notes
