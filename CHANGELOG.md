@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos: 26 pointers in review for the audit's last fixes, one note
+- Growth: batch render merged, kickoff done note
 - illegal.photos audit: pointers and map at site main 3924409, inbox notes
 - Growth: batch render pointer
 - Growth: remove duplicate week 1 note
