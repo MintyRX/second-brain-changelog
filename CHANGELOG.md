@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-bot-invites pointer and map row; invites inbox note
 - ip-bot-feeds pointer and map row; Phase 6 inbox note
 - ip-bot-moderation, ip-bot-tickets pointers and map rows; Phase 5 inbox note
 - illegal.photos: music controls clickable on free canvas (PR 69)
