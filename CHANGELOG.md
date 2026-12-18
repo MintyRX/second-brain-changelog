@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- illegal.photos: home page fixes (PR 50) pointers and inbox note
 - inbox: mistake, commit email for Vercel
 - ip-badges: Booster badge (PR 48)
 - Home PC rule: get Mint's OK on every prompt while the PC is unreachable
