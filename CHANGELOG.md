@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-seo: Search Console verification file pointer
 - ip-seo pointer: PR #74 merged, on main
 - inbox: mistake note, CRLF replace repeat
 - personal-website: SEO pass pointer, map row and inbox note
