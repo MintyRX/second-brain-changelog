@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- ip-bot-verify on its new branch; mistake note: Phase 2 commits missed the PR
 - Embed builder: pointer, map row, admin and database pages, inbox note
 - features: taste pass on dashboard shell and landing
 - ip-bot-verify pointer and map row, ip-discord-verify bot side, Phase 2 and mistake inbox notes
