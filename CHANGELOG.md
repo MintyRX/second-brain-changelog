@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- ip-bot-verify on main (PR 4); restore re-post in review; ip-bot-server self-assign moved to site
 - ip-bot-verify on its new branch; mistake note: Phase 2 commits missed the PR
 - Embed builder: pointer, map row, admin and database pages, inbox note
 - features: taste pass on dashboard shell and landing
