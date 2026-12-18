@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Growth: premium-forever copy decision
 - Growth repo is MintyRX/LP-Growth
 - Start illegal.photos Growth: feature map and post log
 - Pointers: ip-views and ip-canvas on main (PR 79 merged)
