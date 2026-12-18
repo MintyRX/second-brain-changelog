@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-canvas: smooth drag, snap on release, fit paused while held
 - personal-website: editor view count + canvas drag pointers, inbox notes
 - Brain check: Discord bot pointers on main, full file lists, Discord site pointers, decisions
 - ip-page-metadata: PR 77 merged
