@@ -9,6 +9,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-17
 
+- ip-bot-presence, ip-database: editor preview, default avatar, sync logs; inbox note
 - Nightly ingest 2026-12-18: 32 inbox items, 6 mistakes, bot and launch decisions
 - illegal-photos: canvas placeholders, Advanced right-click, panel order (in review); CRLF mistake note
 - ip-bot-server, ip-bot-verify: #welcome; inbox note
