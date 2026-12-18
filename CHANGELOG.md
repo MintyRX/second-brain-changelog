@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal-photos: loading intro on main (PR 67)
 - ip-landing: loading intro in review, plus inbox note and mistake note
 - ip-badges: stamped tile redesign merged (PR 66)
 - personal-website: per-module text color + view counter pill on main (PR 65)
