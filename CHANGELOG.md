@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-badges: stamped tile redesign merged (PR 66)
 - personal-website: per-module text color + view counter pill on main (PR 65)
 - ip-badges: stamped tile redesign in review, inbox note
 - illegal-photos: editor + connections pointers on main after PR 64
