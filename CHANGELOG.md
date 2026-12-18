@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- inbox: mistake note, CRLF replace repeat
+- personal-website: SEO pass pointer, map row and inbox note
 - ip-bot-invites pointer and map row; invites inbox note
 - ip-bot-feeds pointer and map row; Phase 6 inbox note
 - ip-bot-moderation, ip-bot-tickets pointers and map rows; Phase 5 inbox note
