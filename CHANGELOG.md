@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- personal-website: per-module text color + view counter pill (in review, PR 65); sandbox bug notes
 - personal-website: socials first + editor chevron toggle (in review)
 - illegal-photos: canvas placeholders and Advanced right-click on main (PRs 57, 58)
 - ip-bot-verify: PR 7 merged
