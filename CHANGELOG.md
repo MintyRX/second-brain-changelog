@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: Discord Nitro/boost badges (site PR 107, bot PR 24) pointers and inbox note
 - ip-landing: pointer for the higher fidelity home motion pass (PR 106), inbox note
 - ip-bot-giveaways: end time merged (PR 23)
 - Giveaways pointer: end time in review; note on bot update commands
