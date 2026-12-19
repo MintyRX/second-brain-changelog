@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointers: number steppers fix is PR 109
 - personal-website: number field steps and particles second color in review
 - illegal.photos: PR 106 merged (551506d)
 - illegal.photos: Discord banner in red (option C Lens)
