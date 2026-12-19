@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Giveaways pointer: end time in review; note on bot update commands
 - ip-landing: PR 106 detail pass pointer + inbox note
 - ip-bot-giveaways: host line merged (PR 22)
 - Giveaways pointer: host name and avatar in review
