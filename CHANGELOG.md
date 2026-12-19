@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: Discord badges on the Discord card, PRs 105 + bot 21 in review
 - illegal.photos: PR 104 merged, pointers updated
 - illegal.photos: page speed findings, PR 104 pointers
 - ip-web-analytics: Speed Insights PR 103 merged
