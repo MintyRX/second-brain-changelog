@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Giveaways pointer: host name and avatar in review
+- illegal.photos: Discord badges merged (site 105, bot 21), migration live
 - illegal.photos: site PR 105 merged, badges migration pending
 - ip-landing: PR 106 home page motion pointer + inbox note
 - illegal.photos: Discord badges on the Discord card, PRs 105 + bot 21 in review
