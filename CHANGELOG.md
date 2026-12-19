@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Feature map: ip-uploads and ip-music on main (illegal-photos PR 88)
 - illegal.photos: PR 86 merged, pointers on main
 - illegal.photos: pointers for PR 86 follow-up fixes
 - illegal.photos: code review write-back, pointers for PR 86
@@ -12,6 +13,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- personal-website: PR A merged (site PR 89, bot PR 18), pointers on main
 - personal-website: PR A pointers (editor, Discord, avatar ring, signups copy, waitlist removal) and inbox note
 - illegal.photos: audio to MP3 converter and music mute-button-only, in review
 - illegal.photos: ip-account-settings and ip-brand checked at 40efad6
