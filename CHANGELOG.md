@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: Early badge follows founding (PR 95)
 - illegal.photos: founding premium, Creator badge, signup source pointers (PR 95)
 - Feature map: ip-uploads and ip-music on main (illegal-photos PR 88)
 - illegal.photos: PR 86 merged, pointers on main
