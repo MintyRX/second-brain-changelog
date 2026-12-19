@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-name: display name effects PR 117 merged
 - Particle pointers: PR 116 merged
 - ip-avatar: decorations PR 115 merged
 - ip-name: PR 117
