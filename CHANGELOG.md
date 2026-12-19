@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: page speed findings, PR 104 pointers
 - ip-web-analytics: Speed Insights PR 103 merged
 - illegal.photos: Speed Insights pointer (PR 103) + inbox note
 - personal-website: PR 102 merged, canvas and editor pointers on main
