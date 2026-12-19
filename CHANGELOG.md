@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Particle shapes pointers: on main (PR 85 merged as 51c2372)
 - Particle shapes: pointers in review (PR 85), inbox note
 
 ## 2026-12-18
