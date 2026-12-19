@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-bot-giveaways: on main
 - Cursor trails merged (PR 98)
 - ip-bot-giveaways: add PR numbers
 - Cursor pointer: ghost trail
