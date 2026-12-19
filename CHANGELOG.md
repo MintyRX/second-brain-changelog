@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-bot-giveaways: add PR numbers
 - Cursor pointer: ghost trail
 - Cursor trails: pointer, map row, inbox note (PR 98)
 - Badges pointer: PR 97 merged, Developer and Chief of Staff live
