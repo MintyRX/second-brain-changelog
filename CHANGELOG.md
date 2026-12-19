@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos: four pointers checked at 40efad6 (code they list changed in PR 84, text still right)
 - illegal.photos: PR 84 merged, 26 pointers back on main at 40efad6
 - illegal.photos: 26 pointers in review for the audit's last fixes, one note
 - Growth: batch render merged, kickoff done note
