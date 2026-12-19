@@ -10,6 +10,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos: audio to MP3 converter and music mute-button-only, in review
 - illegal.photos: ip-account-settings and ip-brand checked at 40efad6
 - illegal.photos: four pointers checked at 40efad6 (code they list changed in PR 84, text still right)
 - illegal.photos: PR 84 merged, 26 pointers back on main at 40efad6
