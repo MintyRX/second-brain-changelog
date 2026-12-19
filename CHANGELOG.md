@@ -16,6 +16,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-discord: rich presence merged (PR 96), on main
 - ip-discord: full rich presence, in review (claude/discord-rich-presence)
 - Bot feature requests: pointer and inbox note
 - ip-database: PR 93 merged, raw modules revoke on main
