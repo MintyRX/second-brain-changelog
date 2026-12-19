@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Avatar decorations: pointer, map row, inbox note (site PR 115)
+- Particle pointers: Parallax label, PR 116 in review
 - Particle parallax pointers: on main (PR 114 merged)
 - Particle parallax: pointers in review (PR 114), inbox note
 - personal-website: PR 113 cursor uploads merged
