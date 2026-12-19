@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: Discord banner in red (option C Lens)
 - illegal.photos: ice blue light (PR 106, eff2d43)
 - illegal.photos: brand signal lime to red (PR 106, c89ae5d)
 - illegal.photos: home motion fourth pass (lag, clipping) pointer, inbox and mistake note
