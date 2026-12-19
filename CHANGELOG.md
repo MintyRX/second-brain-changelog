@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Particle parallax pointers: on main (PR 114 merged)
 - Particle parallax: pointers in review (PR 114), inbox note
 - personal-website: PR 113 cursor uploads merged
 - Avatar crop on main (PR 112)
