@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: Speed Insights pointer (PR 103) + inbox note
 - personal-website: PR 102 merged, canvas and editor pointers on main
 - illegal-photos: uploads pointer on main after PR #100
 - illegal-photos: uploads pointer + inbox note for Edge video conversion fallback (PR #100)
