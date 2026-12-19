@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Music pointer + inbox note: first-click autoplay (PR 111)
+- Pointers + inbox: quiet editor preview audio (PR 110)
 - ip-badges: PR 108, badge descriptions without full stops
 - Pointers: number steppers fix is PR 109
 - personal-website: number field steps and particles second color in review
