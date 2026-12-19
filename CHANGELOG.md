@@ -25,6 +25,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Nightly ingest 2026-12-19: 60 items, Growth hub, audit findings
 - personal-website: new modules in view (in review), canvas and editor pointers
 - illegal.photos: canvas hug drag fix on main (PR 101)
 - illegal.photos: hug boxes drag to the page edge (in review)
