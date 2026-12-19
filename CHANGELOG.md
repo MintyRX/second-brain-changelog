@@ -13,6 +13,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Bot feature requests: pointer and inbox note
 - ip-database: PR 93 merged, raw modules revoke on main
 - personal-website: PR 90 and PR 92 merged, pointers on main; revoke pending in PR 93
 - ip-discord-server: Join opens the desktop app, in review (claude/prelaunch-c-discord)
