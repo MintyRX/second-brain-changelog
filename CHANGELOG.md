@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: pointers for PR 86 follow-up fixes
 - illegal.photos: code review write-back, pointers for PR 86
 - Particle shapes pointers: on main (PR 85 merged as 51c2372)
 - Particle shapes: pointers in review (PR 85), inbox note
