@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-avatar: decorations PR 115 merged
 - ip-name: PR 117
 - ip-name: six new display name effects in review
 - Avatar decorations: pointer, map row, inbox note (site PR 115)
