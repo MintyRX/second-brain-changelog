@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-name: six new display name effects in review
 - Avatar decorations: pointer, map row, inbox note (site PR 115)
 - Particle pointers: Parallax label, PR 116 in review
 - Particle parallax pointers: on main (PR 114 merged)
