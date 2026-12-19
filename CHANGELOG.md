@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Music pointer: PR 111 merged
 - Avatar crop pointer and note (PR 112)
 - Music pointer + inbox note: first-click autoplay (PR 111)
 - Pointers + inbox: quiet editor preview audio (PR 110)
