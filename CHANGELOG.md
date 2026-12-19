@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-badges: PR 108, badge descriptions without full stops
 - Pointers: number steppers fix is PR 109
 - personal-website: number field steps and particles second color in review
 - illegal.photos: PR 106 merged (551506d)
