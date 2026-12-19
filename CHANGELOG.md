@@ -2,6 +2,10 @@
 
 Progress on a private project. Commit messages only, filtered; the code is private.
 
+## 2026-12-19
+
+- Particle shapes: pointers in review (PR 85), inbox note
+
 ## 2026-12-18
 
 - illegal.photos: ip-account-settings and ip-brand checked at 40efad6
