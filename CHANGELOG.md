@@ -13,6 +13,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- ip-discord-server: Join opens the desktop app, in review (claude/prelaunch-c-discord)
 - ip-database: page_modules revoke split into a follow-up branch
 - personal-website: PR B pointers in review (claude/prelaunch-b) and audit decisions note
 - Rule: every pull request adds a changelog line
