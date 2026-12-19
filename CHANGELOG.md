@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Developer and Chief of Staff badges: pointer, map row, inbox note (PR 97)
 - illegal.photos: PR 95 merged, pointers on main
 - illegal.photos: Early badge follows founding (PR 95)
 - illegal.photos: founding premium, Creator badge, signup source pointers (PR 95)
