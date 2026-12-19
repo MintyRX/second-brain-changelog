@@ -25,6 +25,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- illegal.photos: hug boxes drag to the page edge (in review)
 - Add bot giveaways pointer, map row and inbox note
 - ip-discord: rich presence merged (PR 96), on main
 - ip-discord: full rich presence, in review (claude/discord-rich-presence)
