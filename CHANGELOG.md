@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- illegal.photos: PR 86 merged, pointers on main
 - illegal.photos: pointers for PR 86 follow-up fixes
 - illegal.photos: code review write-back, pointers for PR 86
 - Particle shapes pointers: on main (PR 85 merged as 51c2372)
@@ -11,6 +12,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- personal-website: PR A pointers (editor, Discord, avatar ring, signups copy, waitlist removal) and inbox note
 - illegal.photos: audio to MP3 converter and music mute-button-only, in review
 - illegal.photos: ip-account-settings and ip-brand checked at 40efad6
 - illegal.photos: four pointers checked at 40efad6 (code they list changed in PR 84, text still right)
