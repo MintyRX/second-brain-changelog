@@ -13,6 +13,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Rule: every pull request adds a changelog line
 - personal-website: PR A merged (site PR 89, bot PR 18), pointers on main
 - personal-website: PR A pointers (editor, Discord, avatar ring, signups copy, waitlist removal) and inbox note
 - illegal.photos: audio to MP3 converter and music mute-button-only, in review
