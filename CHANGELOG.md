@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: PR 109 merged, number field steps on main
+- Pointers: number steppers fix (PR 109) on main
 - Pointers: PR 110 merged
 - Music pointer: PR 111 merged
 - Avatar crop pointer and note (PR 112)
