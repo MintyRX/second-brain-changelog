@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: PR 113 cursor uploads merged
 - Avatar crop on main (PR 112)
 - Avatar crop pointer: shows only for uploads
 - personal-website: cursor uploads (.ani convert), PR 113 in review
