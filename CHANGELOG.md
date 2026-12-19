@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Cursor pointer: ghost trail
 - Cursor trails: pointer, map row, inbox note (PR 98)
 - Badges pointer: PR 97 merged, Developer and Chief of Staff live
 - Developer and Chief of Staff badges: pointer, map row, inbox note (PR 97)
@@ -19,6 +20,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- Add bot giveaways pointer, map row and inbox note
 - ip-discord: rich presence merged (PR 96), on main
 - ip-discord: full rich presence, in review (claude/discord-rich-presence)
 - Bot feature requests: pointer and inbox note
