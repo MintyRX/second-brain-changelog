@@ -25,6 +25,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-18
 
+- personal-website: new modules in view (in review), canvas and editor pointers
 - illegal.photos: canvas hug drag fix on main (PR 101)
 - illegal.photos: hug boxes drag to the page edge (in review)
 - Add bot giveaways pointer, map row and inbox note
