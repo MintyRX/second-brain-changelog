@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Editor pointer: noText and 44 px top bar
+- Brain-check: all 16 design draft pointers marked in review with branch and PR; inbox note for tonight's drafts
 - Admin audit trail: pointer and inbox note
 - ip-cursor: presets merged (PR 133)
 - ip-cursor: 30 premade cursors, [redacted] pass
