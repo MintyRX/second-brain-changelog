@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-local-time pointer, map row, inbox note
 - Pointer: metadata preview draft
 - Domain links in the dashboard: pointers and inbox note
 - Pointers: onboarding draft PR 163, aliases draft
