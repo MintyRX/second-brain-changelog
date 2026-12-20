@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Mind Corpus: CLAUDE.md section and inbox note
 - illegal.photos: panel behaviour pointer and map row, inbox note
 - illegal.photos: Paste a link pointer and map row, round 18 pointer updates, inbox note
 - personal-website: touch targets pointer
