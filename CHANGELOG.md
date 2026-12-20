@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- illegal.photos: Show on pointer, map row, editor shortcuts update, inbox note
 - personal-website: help search a11y pointer
 - personal-website: PR 244
 - personal-website: schema help text branch
