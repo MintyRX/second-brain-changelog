@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: tabs keys, field when
 - Support me pointer and map row
 - PR 237 video embeds: image host pointer and inbox line
 - Hours pointer and map row; review round 2 notes
