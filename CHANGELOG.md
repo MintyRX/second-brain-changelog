@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: Mint's decisions, PR 213 own visits, PR 262 pointers
 - illegal.photos: Advanced module search pointer and map row, inbox note
 - illegal.photos: drag reorder pointer and map row, round 19 pointer updates, inbox note with mistake
 - personal-website: night PR summary, pointers for PR 258 and 259
