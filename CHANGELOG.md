@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Music visualizer: pointer note and inbox note
 - personal-website: bundle 190 check, PR 144 dnd colour follow-up
 - Link styles: social links pointer note and inbox note
 - Starter kits: theme pointer note and inbox note
