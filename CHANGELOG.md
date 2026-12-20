@@ -39,6 +39,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointer: metadata preview draft
+- Domain links in the dashboard: pointers and inbox note
 - Pointers: onboarding draft PR 163, aliases draft
 - Pointers: badges draft PR 162, onboarding draft
 - Review of recent features: pointers and inbox note
