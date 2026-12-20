@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-profile-effects: tested, head f640d80
 - personal-website: page polish branch pointers
 - personal-website: design polish batch 2 in pointers
 - Profile effects: feature pointer, map row, inbox note
