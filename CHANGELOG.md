@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: polish commit 7be5ba0, Overview draft branch
 - personal-website: keep back link last on image host pointer
 - personal-website: keep back link last on social links pointer
 - personal-website: links fix and starter page proposal in review
