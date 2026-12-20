@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- illegal.photos: drag reorder pointer and map row, round 19 pointer updates, inbox note with mistake
 - personal-website: night PR summary, pointers for PR 258 and 259
 - Nightly ingest 2026-12-20: 160 items, grope.dev switch, 10 new mistakes
 - Ingest 2026-12-20
