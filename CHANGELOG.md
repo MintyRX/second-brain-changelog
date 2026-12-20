@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- ip-brand: G logo in review (PR 119)
 - personal-website: grope.dev site rename in review (PR 118)
 - inbox: grope.dev domain switch
 
