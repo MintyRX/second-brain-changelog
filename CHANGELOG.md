@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- inbox: more starter kits
+- ip-theme: five more starter kits
 - Feature pointers match the overnight design fixes: labels, defaults, orders
 - personal-website: put back another thread's speed4 wording
 - personal-website: PR numbers 214, 216, 217
