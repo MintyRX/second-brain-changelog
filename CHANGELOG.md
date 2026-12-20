@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: overnight branches for editor menu, graph/error colours, cursor hotspot
 - personal-website: design polish notes on feature pointers
 - personal-website: PR 135 in image host and custom domains pointers
 - personal-website: design polish pointers and inbox note
