@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Gallery pointer: alt text and captions
 - Module order pointer and map row; schedule moved to its own branch; divider rankOf
 - personal-website: radio groups pointer
 - personal-website: editor-saved-flag branch
