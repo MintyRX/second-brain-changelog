@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: dashboard loading pointer, map row, inbox notes
 - personal-website: overnight domain and image host fixes in review
 - ip-bot-server: #boosts pointer
 - inbox: grope.dev banner v2 with [redacted], smear fix
