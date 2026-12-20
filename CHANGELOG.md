@@ -39,6 +39,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Gallery module: pointer, map row, inbox note
+- SEO check: pointer and inbox note
 - Pointers: auth flow draft
 - Help articles: pointer and inbox note
 - Pointers: admin/404 draft, PR 176 head
