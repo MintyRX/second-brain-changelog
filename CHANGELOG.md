@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- inbox: grope.dev banner and G logo files
 - ip-brand: G logo merged (PR 119)
 - ip-brand, ip-seo: grope.dev rename merged (PR 118)
 - ip-brand: G logo in review (PR 119)
