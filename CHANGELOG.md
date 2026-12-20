@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: shrink uploads pointer, inbox note
 - inbox: module type drafts
 - ip-theme: PR 148 and 152 heads after merges
 - personal-website: sign-in messages by code in review
