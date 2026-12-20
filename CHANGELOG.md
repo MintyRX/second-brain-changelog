@@ -39,6 +39,9 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- A11y pass: inbox note
+- ip-wait-and-error-states: PageWait route list
+- Loading screens off shared pages: pointers, mistake and check notes
 - Pointers: PR 172 head, templates store draft
 - personal-website: focus ring and phone clamp branch (pointers, map rows, inbox)
 - Countdown module: pointer, map row, inbox note
