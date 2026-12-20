@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: focus ring and phone clamp branch (pointers, map rows, inbox)
 - Countdown module: pointer, map row, inbox note
 - Pointers: public pages draft (share pages + help article)
 - personal-website: PR 157 and 158 on pointers
