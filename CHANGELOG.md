@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: not-found note, upload refresh, theme tests
 - Bio pointer: reduced-motion hook on PR 210
 - Contact module pointer and map row; Bio reduced-motion fix note
 - Video module pointer and map row; order pointer: Reset card order
