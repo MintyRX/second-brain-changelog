@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-badges: tooltip edge fix pointer, inbox note
 - Pointer: editor draft PR 170
 - Pointer: editor module list draft
 - DB rule tests: inbox note
