@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: PR 219 batch 8
 - personal-website: PR 219 dedupe
 - Overnight design notes: entrance, kits and visualizer pointers, inbox note
 - personal-website: PR 219 batch 7
