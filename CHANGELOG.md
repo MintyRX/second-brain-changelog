@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointers: admin/404 draft, PR 176 head
 - A11y note: correct commit
 - A11y pass: inbox note
 - ip-wait-and-error-states: PageWait route list
