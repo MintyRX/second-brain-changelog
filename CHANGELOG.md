@@ -39,6 +39,9 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: design polish notes on feature pointers
+- personal-website: PR 135 in image host and custom domains pointers
+- personal-website: design polish pointers and inbox note
 - personal-website: image host pointer, folder sentinel and ShareX key reuse
 - personal-website: dashboard loading pointer, map row, inbox notes
 - personal-website: overnight domain and image host fixes in review
