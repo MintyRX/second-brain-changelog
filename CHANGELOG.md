@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: page polish branch pointers
 - personal-website: design polish batch 2 in pointers
 - Profile effects: feature pointer, map row, inbox note
 - personal-website: PR 136 in design polish notes
