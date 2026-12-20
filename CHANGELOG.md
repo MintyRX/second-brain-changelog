@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: upload confirm in review
 - personal-website: auth marks, layout clamp, phone editor header pointers
 - personal-website: draft PR 141 in dashboard shell pointer
 - personal-website: speed pass 2 pointers and inbox note
