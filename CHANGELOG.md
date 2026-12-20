@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- illegal.photos: save key, unsaved round 16 and Show on chip pointers, inbox note
 - personal-website: tab title bfcache pointer
 - personal-website: settings field errors pointer
 - personal-website: PR 218 settings e2e pointer and inbox line
