@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Desktop app pointer, map row and inbox notes
 - ip-templates: PR 129 merged
 - ip-templates: PR 129 content switch in review
 - ip-templates: PR 128 merged
