@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Bot #commands channel merged
 - Bot #commands channel: pointer + inbox note
 - illegal.photos: editor chain pointers and map rows flipped to on main (dee335d)
 - illegal.photos: editor chain merged, inbox note
