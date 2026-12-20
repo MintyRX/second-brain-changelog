@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Host link domain on main
 - Image host link domain pointer, desktop app on main
 - Desktop app pointer: key reveal and direct uploads (PR 131)
 - Desktop app pointer: on main
