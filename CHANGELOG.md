@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: hydration hunt, PR 219 dates
 - inbox: more starter kits
 - ip-theme: five more starter kits
 - Feature pointers match the overnight design fixes: labels, defaults, orders
