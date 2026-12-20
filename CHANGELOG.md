@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Inbox: home page draft options
 - Status line: pointer page, map row and inbox note
 - Desktop security: pointer and inbox note
 - Animated backgrounds: pointer note and inbox note
