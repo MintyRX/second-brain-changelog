@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Show only between: pointer, map row, module-system note, inbox
 - PRs 222, 223 and PR 218 additions: pointers and inbox note
 - Forms help and counters, Copy chips polish, gallery crop: pointers and inbox note
 - Re-check round 2: divider, timeline, gallery, music, theme pointers; inbox notes
