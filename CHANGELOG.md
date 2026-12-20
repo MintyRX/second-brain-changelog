@@ -2,6 +2,10 @@
 
 Progress on a private project. Commit messages only, filtered; the code is private.
 
+## 2026-12-20
+
+- inbox: grope.dev domain switch
+
 ## 2026-12-19
 
 - ip-name: display name effects PR 117 merged
