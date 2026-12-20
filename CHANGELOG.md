@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: touch targets pointer
 - illegal.photos: Reset look pointer and map row, round 17 pointer updates, inbox note
 - personal-website: print and forced-colors pointer
 - personal-website: help summaries pointer
