@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: wait and error states pointer, inbox note
 - ip-theme: new materials pointer, inbox note
 - personal-website: draft PRs 150 and 151, preview screenshot mistake
 - personal-website: PR numbers 143-146 on pointers; auth marks dropped (PR 147 closed, PR 136 covers it)
