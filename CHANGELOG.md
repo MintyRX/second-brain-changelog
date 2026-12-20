@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: PR 157 and 158 on pointers
 - Pointer: share pages draft
 - ip-badges: tooltip edge fix pointer, inbox note
 - Pointer: editor draft PR 170
