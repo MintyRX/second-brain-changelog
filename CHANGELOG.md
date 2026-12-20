@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Admin audit trail: pointer and inbox note
 - ip-cursor: presets merged (PR 133)
 - ip-cursor: 30 premade cursors, [redacted] pass
 - ip-cursor: premade cursor presets (PR 133)
