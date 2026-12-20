@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- illegal.photos: editor chain merged, inbox note
 - personal-website: flip merged overnight PR pointers to on main, deploy note
 - illegal.photos: editor pointer for stale save status, inbox note
 - personal-website: Mint's decisions, PR 213 own visits, PR 262 pointers
