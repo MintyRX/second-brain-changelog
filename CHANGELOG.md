@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointers: auth flow draft
 - Help articles: pointer and inbox note
 - Pointers: admin/404 draft, PR 176 head
 - A11y note: correct commit
