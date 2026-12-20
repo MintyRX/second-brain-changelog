@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: help search a11y pointer
 - personal-website: PR 244
 - personal-website: schema help text branch
 - Editor pointer: undo pair, shortcuts sheet, repair; round 13 note
