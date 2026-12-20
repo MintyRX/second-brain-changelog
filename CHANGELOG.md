@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Pointers: draft heads after the tablet-width critique pass
 - Dashboard phone pass: pointer note and inbox note
 - A11y pass: pointers and inbox note
 - Settings auth on the server, analytics beside the profile: pointers and inbox
