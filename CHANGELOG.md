@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: help summaries pointer
 - illegal.photos: bot embeds pointer (claude/draft-bot-embeds)
 - illegal.photos: desktop app brand pass pointer (PR 250)
 - illegal.photos: save key, unsaved round 16 and Show on chip pointers, inbox note
