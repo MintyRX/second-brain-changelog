@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: PR 219 tilt, cursor, weather
 - personal-website: PR 219 spotify bar
 - personal-website: PR 219 status words, initials
 - personal-website: PR 219 rolling fixes, typing emoji
