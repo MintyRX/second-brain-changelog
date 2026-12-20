@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- ip-cursor: 30 premade cursors, [redacted] pass
 - ip-cursor: premade cursor presets (PR 133)
 - Host link domain on main
 - Image host link domain pointer, desktop app on main
