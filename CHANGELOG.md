@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- ip-dashboard-loading: lazy qrcode note; inbox note
 - personal-website: a11y/phone and editor save tests branches (pointers, map rows, inbox)
 - ip-links-page, ip-dashboard-shell: links and shell drafts, PR 136 label fix
 - personal-website: shrink uploads pointer, inbox note
