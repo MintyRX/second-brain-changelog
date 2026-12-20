@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- PR 233 axe fixes: help and badges pointers, inbox line
 - Commissions module pointer and map row
 - PR 232 gallery link names: pointer and inbox line
 - Pointers: public transform hook, Contact encoding, music and icon touch targets
