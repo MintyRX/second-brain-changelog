@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Editor pointer: redo; round 12 note
 - Add module search pointer and map row; Now pointer update
 - Now pointer and map row; review round note
 - personal-website: tabs keys, field when
