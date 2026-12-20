@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- ip-brand: 3D Discord banner (PR 121)
 - inbox: 3D chain banner for grope.dev
 - inbox: grope.dev banner and G logo files
 - ip-brand: G logo merged (PR 119)
