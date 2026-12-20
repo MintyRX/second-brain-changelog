@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: put back another thread's speed4 wording
+- personal-website: PR numbers 214, 216, 217
 - inbox: own-PR review pass
 - personal-website: PR 219 batch 8
 - personal-website: PR 219 dedupe
