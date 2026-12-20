@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Profile effects: feature pointer, map row, inbox note
 - personal-website: PR 136 in design polish notes
 - inbox: overnight security pass
 - personal-website: overnight branches for editor menu, graph/error colours, cursor hotspot
