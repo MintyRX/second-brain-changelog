@@ -39,6 +39,9 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: auth marks, layout clamp, phone editor header pointers
+- personal-website: draft PR 141 in dashboard shell pointer
+- personal-website: speed pass 2 pointers and inbox note
 - personal-website: polish commit 7be5ba0, Overview draft branch
 - personal-website: keep back link last on image host pointer
 - personal-website: keep back link last on social links pointer
