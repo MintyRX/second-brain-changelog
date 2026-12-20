@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointers: settings draft PR 160, badges draft
 - Pointers: settings draft, shell draft PR 159, links label kept
 - ip-dashboard-loading: lazy qrcode note; inbox note
 - personal-website: a11y/phone and editor save tests branches (pointers, map rows, inbox)
