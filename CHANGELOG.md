@@ -39,6 +39,9 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: keep back link last on image host pointer
+- personal-website: keep back link last on social links pointer
+- personal-website: links fix and starter page proposal in review
 - ip-profile-effects: tested, head f640d80
 - personal-website: page polish branch pointers
 - personal-website: design polish batch 2 in pointers
