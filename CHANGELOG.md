@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Name effects and decorations: pointer notes and inbox note
 - Desktop stall: pointer and inbox note
 - Inbox: home page draft options
 - Status line: pointer page, map row and inbox note
