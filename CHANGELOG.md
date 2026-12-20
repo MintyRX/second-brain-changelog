@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- PR 230 domain rows, PR 229 name length: pointers and inbox note
 - PR 218 host tests and PR 229 emoji cuts: pointers and inbox note
 - personal-website: not-found note, upload refresh, theme tests
 - Bio pointer: reduced-motion hook on PR 210
