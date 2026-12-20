@@ -4,6 +4,8 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- inbox: wording fix
+- ip-custom-domains: shared pool (PR 127); inbox note
 - ip-legal: details filled (PR 126)
 - ip-image-host: on main (PR 125 merged)
 - ip-legal on main (PR 124 merged)
