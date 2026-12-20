@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Link styles design pass: pointer note and inbox note
 - personal-website: aria-group-labels editor link
 - personal-website: aria-group-labels branch
 - personal-website: landing-nav-labels branch, PR 174 numbers
