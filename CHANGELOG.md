@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- E2E tests (PR 218): feature pointer, map row, inbox note
 - personal-website: music-track-removed branch
 - Link styles design pass: pointer note and inbox note
 - personal-website: aria-group-labels editor link
