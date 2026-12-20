@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Re-check round 2: divider, timeline, gallery, music, theme pointers; inbox notes
 - Copy chips: pointer, map row, inbox note
 - Timeline pointer and map row; re-check fixes in theme, gallery, music and simple-mode pointers
 - Add module previews: pointer and inbox note
