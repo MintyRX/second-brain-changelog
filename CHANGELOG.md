@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- ip-legal on main (PR 124 merged)
 - ip-custom-domains: PR 123 merged
 - ip-image-host: pointer, map row, inbox note (PR 125)
 - ip-legal pointer and map row (PR 124); inbox note
