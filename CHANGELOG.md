@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Hours pointer and map row; review round 2 notes
 - Pointers: share dialog, contact migration, video and music fixes
 - PR 233 axe fixes: help and badges pointers, inbox line
 - Commissions module pointer and map row
