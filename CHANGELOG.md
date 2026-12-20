@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- personal-website: tab title bfcache pointer
 - personal-website: settings field errors pointer
 - personal-website: PR 218 settings e2e pointer and inbox line
 - personal-website: canvas holo var pointer
