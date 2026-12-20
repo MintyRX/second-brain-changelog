@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- ip-templates: full-look previews, PR 128 in review
 - ip-custom-domains: PR 127 merged
 - ip-custom-domains: guns.lol-style domains + image host links (PR 127)
 - inbox: wording fix
