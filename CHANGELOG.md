@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- PR 232 gallery link names: pointer and inbox line
 - Pointers: public transform hook, Contact encoding, music and icon touch targets
 - PR 230 domain rows, PR 229 name length: pointers and inbox note
 - PR 218 host tests and PR 229 emoji cuts: pointers and inbox note
