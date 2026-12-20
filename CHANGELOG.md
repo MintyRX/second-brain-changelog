@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- Pointer: editor draft PR 170
 - Pointer: editor module list draft
 - DB rule tests: inbox note
 - Pointers: PRs 164 and 167, help nav a11y fix
