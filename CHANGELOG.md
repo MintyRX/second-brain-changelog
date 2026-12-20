@@ -4,6 +4,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-20
 
+- Account deletion: pointers and inbox note
 - Link click effect: pointer note and inbox note
 - Splash styles: pointer note and inbox note
 - Premium checks: pointers and inbox note
