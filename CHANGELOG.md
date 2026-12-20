@@ -14,6 +14,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- inbox: grope.dev banner v2 with [redacted], smear fix
 - inbox: grope.dev banner redone with [redacted]
 - ip-name: display name effects PR 117 merged
 - Particle pointers: PR 116 merged
