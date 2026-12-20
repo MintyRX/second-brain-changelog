@@ -39,6 +39,7 @@ Progress on a private project. Commit messages only, filtered; the code is priva
 
 ## 2026-12-19
 
+- personal-website: PR numbers 143-146 on pointers; auth marks dropped (PR 147 closed, PR 136 covers it)
 - personal-website: image wall and analytics drafts in pointers
 - ip-theme: page entrance pointer, inbox note
 - personal-website: upload confirm in review
